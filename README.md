@@ -2,7 +2,7 @@ We have created a free tool to convert Squarespace data into BigCommerce-compati
 You can use this tool to convert your product, customer, and order data into files that are ready to import into BigCommerce.
 Once converted, you can upload the product and customer files directly through BigCommerce's own Import screens. Orders need one extra step, covered in Step 6 below, since BigCommerce has no built-in order importer.
 
-Please see the detailed instructions at :
+Please see the detailed instructions at: **https://firstwireapp.com/blog/squarespace-to-bigcommerce-migration-free-tool/**
 
 See the code and guide below.
 
